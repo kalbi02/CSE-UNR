@@ -1,0 +1,43 @@
+{
+  "interval": 0.5,
+  "tap_jitter": 3,
+  "connect": null,
+  "serial": null,
+  "package": "com.TechTreeGames.TheTower",
+  "max_runs": 0,
+  "targets": [
+    {
+      "name": "retry",
+      "templates": ["templates/retry.png"],
+      "threshold": 0.85,
+      "cooldown": 5,
+      "delay_after": 3,
+      "end_frame": true,
+      "stat": "runs"
+    },
+    {
+      "name": "close_popup",
+      "templates": ["templates/close.png"],
+      "threshold": 0.88,
+      "cooldown": 2,
+      "delay_after": 1,
+      "end_frame": true
+    },
+    {
+      "name": "claim_gems",
+      "templates": ["templates/claim.png"],
+      "threshold": 0.85,
+      "cooldown": 10,
+      "delay_after": 1,
+      "stat": "gem_claims"
+    },
+    {
+      "name": "gem",
+      "templates": ["templates/gem.png"],
+      "threshold": 0.75,
+      "max_taps": 5,
+      "delay_after": 0.1,
+      "stat": "gems"
+    }
+  ]
+}
